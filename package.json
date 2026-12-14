@@ -1,0 +1,17 @@
+{
+  "name": "typescript-oop",
+  "version": "1.0.0",
+  "description": "TypeScript Inheritance and Polymorphism practical assignment",
+  "scripts": {
+    "build": "tsc",
+    "multilevel": "node dist/inheritance/multilevel.js",
+    "hierarchical": "node dist/inheritance/hierarchical.js",
+    "multiple": "node dist/inheritance/multiple.js",
+    "hybrid": "node dist/inheritance/hybrid.js",
+    "polymorphism": "node dist/polymorphism/method-overriding.js",
+    "start": "npm run build && npm run multilevel && npm run hierarchical && npm run multiple && npm run hybrid && npm run polymorphism"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
